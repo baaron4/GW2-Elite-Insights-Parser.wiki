@@ -16,16 +16,24 @@ This page will explain how each setting will effect your evtc parse. Note that t
 * **Boons Graph/Show Important Profession Specific Boons** :  will turn on and off any profession buffs from boon tables and player tabs
 
 * **Rotation Graph/Parse Rotation** :  will turn on and off the rotation displaying in the player tab graph
+![wiki10](https://user-images.githubusercontent.com/30677999/41197343-a58bd65a-6c1f-11e8-8004-77b350e9fb74.png)
 
 * **Rotation Graph/Show Skill Icons** :  will turn on and off the icons of each skill showing inside the graph
+![wiki11](https://user-images.githubusercontent.com/30677999/41197347-cb786e46-6c1f-11e8-97f5-d527d8f79f0c.png)
 
 * **Rotation Graph/Show Simple Rotation Tab** :  will turn on and off a tab for player rotation with a simple interface
+![wiki12](https://user-images.githubusercontent.com/30677999/41197349-ea455172-6c1f-11e8-9874-ebac1982797a.png)
+![wiki13](https://user-images.githubusercontent.com/30677999/41197351-0f2ee804-6c20-11e8-8f4d-33dee2fea40a.png)
 
 * **Rotation Graph/Show Auto Attacks** :  will turn on and off auto attacks from showing in the "Simple Rotation Tab"
+![wiki14](https://user-images.githubusercontent.com/30677999/41197356-4414c19c-6c20-11e8-808a-5250519a36dc.png)
 
 * **Rotation Graph/Large Skill Icons** :  will turn on and off larger skill icons for the simple rotation tab
+![wiki15](https://user-images.githubusercontent.com/30677999/41197372-eee05780-6c20-11e8-97fb-1be2db76d645.png)
 
 * **Boss/Show Boss Summary** :  will turn on and off a "Boss" tab that displays the boss as if it was a player plus condi uptimes
+![wiki16](https://user-images.githubusercontent.com/30677999/41197375-0f849c4e-6c21-11e8-88ab-4f9d6d4b617a.png)
+![wiki 17](https://user-images.githubusercontent.com/30677999/41197380-3c330320-6c21-11e8-8f63-06f78afe5c1e.png)
 
 * **Show Estimates Tab** : (currently not available) will turn on and off a tab for graphs/tables that are assumed from the combat data (CC,etc)
 
