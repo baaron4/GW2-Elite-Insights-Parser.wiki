@@ -94,7 +94,7 @@ Damage Buffs: for buffs that come from a specific profession that effect dps
 Defensive Buffs: for buffs that come from a specific profession that effect survivability
 Each has an:
 1. Uptime: Percent time/average stacks that the buff/boon was on the player (hover over player name for average boons on that player at any given time)
-2. Generation (self):  Percent time/average stacks that that player generated onto themselves, hover for overstack
+2. Generation (self):  Percent time/average stacks that that player generated onto themselves, hover for overstack **(the player itself is excluded from all the other three sections)**
 3. Generation (Group):  Percent time/average stacks that that player generated onto anyone in their subgroup, hover for overstack
 4. Generation (Off- Group):  Percent time/average stacks that that player generated onto anyone outside of their subgroup, hover for overstack
 5. Generation (Squad):  Percent time/average stacks that that player generated onto anyone in the squad, hover for overstack
