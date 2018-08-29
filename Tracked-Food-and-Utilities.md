@@ -45,3 +45,20 @@ The following Foods/Utilities are currently tracked by the parser, as well as th
 * Tin of Fruitcake <img src="https://wiki.guildwars2.com/images/a/af/Tin_of_Fruitcake.png" width="25">
 * Writ of Masterful Malice <img src="https://wiki.guildwars2.com/images/2/20/Writ_of_Masterful_Malice.png" width="25">
 * Writ of Masterful Strength <img src="https://wiki.guildwars2.com/images/2/2b/Writ_of_Masterful_Strength.png" width="25">
+* Powerful Potion of Flame Legion Slaying <img src="https://wiki.guildwars2.com/images/e/e2/Powerful_Potion_of_Flame_Legion_Slaying.png" width="25">
+* Powerful Potion of Halloween Slaying <img src="https://wiki.guildwars2.com/images/f/fe/Powerful_Potion_of_Halloween_Slaying.png" width="25">
+* Powerful Potion of Centaur Slaying <img src="https://wiki.guildwars2.com/images/3/3b/Powerful_Potion_of_Centaur_Slaying.png" width="25">
+* Powerful Potion of Krait Slaying <img src="https://wiki.guildwars2.com/images/b/b4/Powerful_Potion_of_Krait_Slaying.png" width="25">
+* Powerful Potion of Ogre Slaying <img src="https://wiki.guildwars2.com/images/b/b5/Powerful_Potion_of_Ogre_Slaying.png" width="25">
+* Powerful Potion of Elemental Slaying <img src="https://wiki.guildwars2.com/images/5/5f/Powerful_Potion_of_Elemental_Slaying.png" width="25">
+* Powerful Potion of Destroyer Slaying <img src="https://wiki.guildwars2.com/images/b/bd/Powerful_Potion_of_Destroyer_Slaying.png" width="25">
+* Powerful Potion of Nightmare Court Slaying <img src="https://wiki.guildwars2.com/images/7/74/Powerful_Potion_of_Nightmare_Court_Slaying.png" width="25">
+* Powerful Potion of Slaying Scarlet's Armies <img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" width="25">
+* Powerful Potion of Undead Slaying <img src="https://wiki.guildwars2.com/images/b/bd/Powerful_Potion_of_Undead_Slaying.png" width="25">
+* Powerful Potion of Dredge Slaying <img src="https://wiki.guildwars2.com/images/9/9a/Powerful_Potion_of_Dredge_Slaying.png" width="25">
+* Powerful Potion of Inquest Slaying <img src="https://wiki.guildwars2.com/images/f/fb/Powerful_Potion_of_Inquest_Slaying.png" width="25">
+* Powerful Potion of Demon Slaying <img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" width="25">
+* Powerful Potion of Grawl Slaying <img src="https://wiki.guildwars2.com/images/1/15/Powerful_Potion_of_Grawl_Slaying.png" width="25">
+* Powerful Potion of Sons of Svanir Slaying <img src="https://wiki.guildwars2.com/images/3/33/Powerful_Potion_of_Sons_of_Svanir_Slaying.png" width="25">
+* Powerful Potion of Outlaw Slaying <img src="https://wiki.guildwars2.com/images/e/ec/Powerful_Potion_of_Outlaw_Slaying.png" width="25">
+* Powerful Potion of Ice Brood Slaying <img src="https://wiki.guildwars2.com/images/0/0d/Powerful_Potion_of_Ice_Brood_Slaying.png" width="25">
