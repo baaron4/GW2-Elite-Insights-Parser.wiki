@@ -32,7 +32,7 @@ This will explain what each number is and how its calculated so you may have a b
 Your composition as it looks in the squad panel (each row being a sub group). Each panel will represent 1 player with contents in this order:
 1. Icon representing class/elite spec
 2. Weapon sets used ( this is detected from rotation so will not always be correct)
-3. potential role based on stat comparison. 10 means that player has the highest of that stat compared to the rest of the squad with 9 being second highest, etc etc
+3. potential role based on stat comparison. 10 means that player has the highest of that stat compared to the rest of the squad with 5 being half of that value, etc. These values are only relative. 
 4. Name will be cut of to fit the cell
 
 ## Stats
