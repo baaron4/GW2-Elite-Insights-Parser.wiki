@@ -114,9 +114,10 @@ Hover over a header for that mechanics actual name
 4. Also Number of boons at any given time, for classes that benefit based on number of present boons
 5. Skill rotation: Each square represents a skill cast:
 * Pink outline: Casted with Quickness
+* Black outline: Casted without Quickness (default)
 * Blue inside: Casted without cancelling
 * Green inside: Casted and canceled the aftercast (Time saved == good)
-* red inside: Casted and canceled before it properly activated the skill (Time wasted == bad)
+* Red inside: Casted and canceled before it properly activated the skill (Time wasted == bad)
 Hover over for skill name and time spent casting
 Zoom in to see skill icon and compare to boons and dps graphs
 6. The damage that the player contributed to its own dps. This can be lower if minions where a significant factor to a players dps
