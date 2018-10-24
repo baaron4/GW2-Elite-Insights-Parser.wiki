@@ -17,6 +17,7 @@ The following Foods/Utilities are currently tracked by the parser, as well as th
 * Bowl of Seaweed Salad <img src="https://wiki.guildwars2.com/images/1/1c/Bowl_of_Seaweed_Salad.png" width="25">
 * Bowl of Orrian Truffle and Meat Stew <img src="https://wiki.guildwars2.com/images/b/b8/Bowl_of_Orrian_Truffle_and_Meat_Stew.png" width="25">
 * Plate of Mussels Gnashblade <img src="https://wiki.guildwars2.com/images/7/7b/Plate_of_Mussels_Gnashblade.png" width="25">
+* (Soul Pastry <img src="https://wiki.guildwars2.com/images/2/2c/Soul_Pastry.png" width="25"> will be tracked with coming release after 1.8.1.0)
 * Spring Roll <img src="https://wiki.guildwars2.com/images/d/da/Spring_Roll.png" width="25">
 * Plate of Beef Rendang <img src="https://wiki.guildwars2.com/images/d/d0/Plate_of_Beef_Rendang.png" width="25">
 * Dragon's Revelry Starcake <img src="https://wiki.guildwars2.com/images/2/2b/Dragon%27s_Revelry_Starcake.png" width="25">
