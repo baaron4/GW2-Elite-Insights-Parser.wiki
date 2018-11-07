@@ -63,3 +63,6 @@ The following Foods/Utilities are currently tracked by the parser, as well as th
 * Powerful Potion of Sons of Svanir Slaying <img src="https://wiki.guildwars2.com/images/3/33/Powerful_Potion_of_Sons_of_Svanir_Slaying.png" width="25">
 * Powerful Potion of Outlaw Slaying <img src="https://wiki.guildwars2.com/images/e/ec/Powerful_Potion_of_Outlaw_Slaying.png" width="25">
 * Powerful Potion of Ice Brood Slaying <img src="https://wiki.guildwars2.com/images/0/0d/Powerful_Potion_of_Ice_Brood_Slaying.png" width="25">
+* Mist Offensive Potion <img src="https://wiki.guildwars2.com/images/8/8d/Mist_Offensive_Potion.png" width="25"> (as well as large and infinite counterparts)
+* Mist Defensive Potion <img src="https://wiki.guildwars2.com/images/e/e6/Mist_Defensive_Potion.png" width="25"> (as well as large and infinite counterparts)
+* Mist Mobility Potion <img src="https://wiki.guildwars2.com/images/2/22/Mist_Mobility_Potion.png" width="25"> (as well as large and infinite counterparts)
