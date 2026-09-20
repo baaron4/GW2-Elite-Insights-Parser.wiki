@@ -12,7 +12,7 @@ This will explain what each number is and how its calculated so you may have a b
 4. [Mechanics](#mechanics)
 5. [Player](#player)
 6. [Boss](#boss)
-### Bottem
+### Bottom
 1. [Arc Version](#arc-version)
 2. [Boss ID](#boss-id)
 3. [Recorded By](#recorded-by)
